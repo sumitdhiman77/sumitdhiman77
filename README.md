@@ -1,6 +1,6 @@
 # Hi 👋, I'm Sumit Dhiman 🚀
 
-### Next.js Full Stack Developer | MERN Stack Specialist
+### MERN Stack | Next.js | Full Stack Developer 
 Building scalable, production-ready web applications with a focus on Performance, Security, and Clean Architecture.
 
 ---
